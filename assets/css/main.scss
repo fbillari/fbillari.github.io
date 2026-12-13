@@ -36,3 +36,9 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Light orange background in light (daytime) mode only; dark mode is unchanged */
+html:not([data-theme="dark"]) {
+    --global-bg-color        : #fff4e8;
+    --global-footer-bg-color : #fde9d3;
+}
