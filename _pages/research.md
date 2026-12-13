@@ -13,7 +13,7 @@ author_profile: true
   .paper .paper-abstract { margin-top: 0.6em; }
 </style>
 
-## Job Market Paper
+## Working Papers
 
 <div class="paper">
 <p class="paper-title"><strong>Don't Try Again: Screening Through Attempt Limits</strong><br>
@@ -23,8 +23,6 @@ author_profile: true
 <p>Licensing and civil-service examinations often cap the number of times a candidate may take them. This paper uses mechanism design theory to model the attempt limit as a tool for screening candidates' skills through the dynamic allocation of testing opportunities. In a two-period model, candidates privately know their skill level, and low-skilled candidates can acquire skills between attempts. An attempt limit grants a single attempt but lets the candidate choose when to use it: high-skilled candidates take the test at once, whereas low-skilled candidates postpone it and acquire skills in the meantime. The limit sorts candidates before testing them, but it is incentive compatible only if the test is not too lenient, and it denies high-skilled candidates a second chance. Whether the limit is optimal depends on which features of the test an institution controls: the paper characterizes the optimal testing policy when leniency and accuracy are given, when leniency is chosen as well, and when costly accuracy is also chosen. When the institution that sets the attempt limit takes the test as given, the model predicts that limits should appear at intermediate leniency, and only there. Consistent with this prediction, attempt limits on the Uniform Bar Examination are tightest at intermediate passing scores and rare where the exam is lenient.</p>
 </div>
 </div>
-
-## Working Papers
 
 <div class="paper">
 <p class="paper-title"><strong>Media Capture in Local News Markets</strong></p>
