@@ -38,15 +38,9 @@ author_profile: true
 
 **Competition among Licensing Authorities**
 
-How competition among jurisdictions for mobile professionals shapes attempt limits, passing standards, and the value of portable test scores.
-
 **Why Do Attempt Limits Raise Passing Rates? A Quantitative Analysis**
 
-A dynamic model of repeated attempts, calibrated to U.S. bar exam data, that decomposes the effect of attempt limits into the exclusion of candidates who exhaust their attempts and candidates' responses to the limit.
-
 **[Visual Media Bias: Evidence from Computer Vision and Machine Learning](/files/Billari_Visual_Media_Bias.pdf)**
-
-Whether newspapers use less flattering photographs of politicians from the opposing party, measured with computer vision and identified from the moment a candidate becomes the presumptive nominee.
 
 <script>
   document.querySelectorAll('.abstract-toggle').forEach(function (link) {
