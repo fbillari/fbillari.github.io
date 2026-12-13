@@ -37,8 +37,18 @@
     "layout/sidebar"
 ;
 
-/* Light orange background in light (daytime) mode only; dark mode is unchanged */
+/* Orange links on a white background (light mode) */
 html:not([data-theme="dark"]) {
-    --global-bg-color        : #fff4e8;
-    --global-footer-bg-color : #fde9d3;
+    --global-base-color          : #d9620b;
+    --global-link-color          : #d9620b;
+    --global-link-color-hover    : #a84a05;
+    --global-link-color-visited  : #c0560a;
+}
+
+/* Orange links in dark mode, slightly lighter so they stay readable */
+html[data-theme="dark"] {
+    --global-base-color          : #ff9a3c;
+    --global-link-color          : #ff9a3c;
+    --global-link-color-hover    : #ffb76b;
+    --global-link-color-visited  : #f08a2c;
 }
